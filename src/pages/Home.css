@@ -1,0 +1,364 @@
+
+  
+.home {
+  min-height: 100vh;
+}
+
+.hero {
+  height: 100vh;
+  background: linear-gradient(135deg, rgba(0, 0, 0, 0.7), rgba(255, 215, 0, 0.3)), url('/src/assets/cove\ home.jpg') center/cover no-repeat; 
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #FFF;
+  padding: 0 20px;
+  position: relative;
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.4);
+  z-index: 1;
+}
+
+.hero .hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 800px;
+}
+
+.hero h1 {
+  font-size: 4rem;
+  margin-bottom: 20px;
+  text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.5);
+  font-family: 'Amiri', serif;
+}
+
+.hero p {
+  font-size: 1.5rem;
+  margin-bottom: 30px;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.cta-button {
+  background: linear-gradient(135deg, #FFD700, #B8860B);
+  color: #000;
+  border: none;
+  padding: 15px 30px;
+  font-size: 1.2rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  cursor: pointer;
+  border-radius: 5px;
+  box-shadow: 0 4px 20px rgba(255, 215, 0, 0.3);
+  transition: all 0.3s ease;
+}
+
+.cta-button:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 25px rgba(255, 215, 0, 0.5);
+}
+
+.features {
+  padding: 80px 50px;
+  background: #F4E4BC; 
+  text-align: center;
+}
+
+.features h2 {
+  color: #0a0900;
+  margin-bottom: 50px;
+  font-family: 'Amiri', serif;
+  font-size: 2.5rem;
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.feature-card {
+  background: #FFF;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 30px rgba(255, 215, 0, 0.2);
+}
+
+.feature-card h3 {
+  color: #FFD700;
+  margin-bottom: 15px;
+  font-family: 'Amiri', serif;
+}
+
+.feature-card p {
+  color: #333;
+  line-height: 1.6;
+  font-family: 'Montserrat', sans-serif;
+}
+
+
+
+.stats {
+  padding: 80px 50px;
+  background: #F4E4BC;
+  text-align: center;
+}
+
+.stats h2 {
+  color: #080701;
+  margin-bottom: 50px;
+  font-family: 'Amiri', serif;
+  font-size: 2.5rem;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 30px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.stat-item h3 {
+  font-size: 3rem;
+  color: #FFD700;
+  margin-bottom: 10px;
+  font-family: 'Amiri', serif;
+}
+
+.stat-item p {
+  font-size: 1.1rem;
+  color: #333;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.membership {
+  padding: 80px 50px;
+  background: #000;
+  color: #FFF;
+  text-align: center;
+}
+
+.membership h2 {
+  color: #FFD700;
+  margin-bottom: 50px;
+  font-family: 'Amiri', serif;
+  font-size: 2.5rem;
+}
+
+.membership-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.membership-card {
+  background: #FFF;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.membership-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 30px rgba(255, 215, 0, 0.2);
+}
+
+.membership-card h3 {
+  color: #FFD700;
+  margin-bottom: 15px;
+  font-family: 'Amiri', serif;
+}
+
+.membership-card p {
+  color: #333;
+  margin-bottom: 20px;
+  line-height: 1.6;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.membership-card .price {
+  display: block;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #FFD700;
+  margin-bottom: 20px;
+}
+
+.news {
+  padding: 80px 50px;
+  background: #F4E4BC;
+  text-align: center;
+}
+
+.news h2 {
+  color: #100d01;
+  margin-bottom: 50px;
+  font-family: 'Amiri', serif;
+  font-size: 2.5rem;
+}
+
+.news-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.news-item {
+  background: #FFF;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.news-item:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 30px rgba(255, 215, 0, 0.2);
+}
+
+.news-item h3 {
+  color: #FFD700;
+  margin-bottom: 15px;
+  font-family: 'Amiri', serif;
+}
+
+.news-item p {
+  color: #333;
+  margin-bottom: 20px;
+  line-height: 1.6;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.news-item .read-more {
+  color: #FFD700;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.news-item .read-more:hover {
+  color: #B8860B;
+}
+
+.testimonials {
+  padding: 80px 50px;
+  background: #000;
+  color: #FFF;
+  text-align: center;
+}
+
+.testimonials h2 {
+  color: #FFD700;
+  margin-bottom: 50px;
+  font-family: 'Amiri', serif;
+  font-size: 2.5rem;
+}
+
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.testimonial {
+  background: #FFF;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  position: relative;
+}
+
+.testimonial::before {
+  content: '"';
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  font-size: 3rem;
+  color: #FFD700;
+  font-family: 'Amiri', serif;
+}
+
+.testimonial p {
+  color: #333;
+  font-style: italic;
+  margin-bottom: 15px;
+  padding-left: 50px;
+  line-height: 1.6;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.testimonial cite {
+  color: #FFD700;
+  font-weight: 600;
+  padding-left: 50px;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.cta-section {
+  padding: 80px 50px;
+  background: #F4E4BC;
+  text-align: center;
+}
+
+.cta-section h2 {
+  color: #FFD700;
+  margin-bottom: 20px;
+  font-family: 'Amiri', serif;
+  font-size: 2.5rem;
+}
+
+.cta-section p {
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+  color: #333;
+  font-family: 'Montserrat', sans-serif;
+}
+
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 2.5rem;
+  }
+  .hero p {
+    font-size: 1.2rem;
+  }
+  .features,
+  .gallery,
+  .stats,
+  .membership,
+  .news,
+  .testimonials,
+  .cta-section {
+    padding: 40px 20px;
+  }
+  .features-grid,
+  .gallery-grid,
+  .stats-grid,
+  .membership-grid,
+  .news-grid,
+  .testimonials-grid {
+    grid-template-columns: 1fr;
+  }
+}
